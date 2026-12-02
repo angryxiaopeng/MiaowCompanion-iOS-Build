@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app_id": "miaow-software",
-  "sequence": 5,
+  "sequence": 6,
   "web": {
     "latest": {
       "id": "web-1.3.0",
@@ -21,56 +21,38 @@
   },
   "android": {
     "latest": {
-      "version": "1.3.0",
-      "version_code": 4,
+      "version": "1.4.7",
+      "version_code": 18,
       "package": "cn.miaow.online",
-      "bytes": 26372181,
-      "sha256": "bac74ac955b9f83ca2ff0a929bb32df5889e4a92652779ec4d161fac131247ee",
-      "filename": "MiaowOnline_Android_4_update.apk",
+      "bytes": 26523733,
+      "sha256": "9b28028701422748816d530a0dbb2239f39fabe3227db0e177b9c1f814bb503b",
+      "filename": "Miaow_Android_1.4.7.apk",
       "parts": [
         {
-          "url": "https://streamy-shard-6yvk8pq.shipstatic.com/MiaowOnline_Android_4_update.apk.part0.bin",
-          "bytes": 13631488,
-          "sha256": "fb4e2ffe0a19c5295e461ebbc3899ed190568048e7a68a893fa69071584794d2"
+          "url": "https://primal-mirror-4j9n4mp.shipstatic.com/Miaow_Android_1.4.7_code18.part01.bin",
+          "bytes": 8841243,
+          "sha256": "6f107c07c63652848b331afd9418312b30e2961507fd5727f64c5afc909962b5"
         },
         {
-          "url": "https://streamy-shard-6yvk8pq.shipstatic.com/MiaowOnline_Android_4_update.apk.part1.bin",
-          "bytes": 12740693,
-          "sha256": "0325d11dc62da63a1d0b70980b606b4be3ab4c841f6caa9fd40d5aecd9b1d3ad"
+          "url": "https://elastic-shard-gww67d9.shipstatic.com/Miaow_Android_1.4.7_code18.part02.bin",
+          "bytes": 8841243,
+          "sha256": "ed74bb3f73e2fc32f41af35a59ef31a51cf5da935e62ea039180e0240dc8b887"
+        },
+        {
+          "url": "https://crystal-star-gh2w6dr.shipstatic.com/Miaow_Android_1.4.7_code18.part03.bin",
+          "bytes": 8841247,
+          "sha256": "094c13afc8ccd63d2f25f89c0cb25fcb7aba0939cb4010de868bd7e846e4e889"
         }
       ]
     },
-    "recovery": {
-      "version": "1.2.0-restored",
-      "version_code": 5,
-      "package": "cn.miaow.online",
-      "bytes": 25413633,
-      "sha256": "2998a7ecc0a00644418c41ff523c8e02fdbcea2dc5793fe943bf9d17ae0d41a6",
-      "filename": "MiaowOnline_Android_5_recovery.apk",
-      "parts": [
-        {
-          "url": "https://streamy-shard-6yvk8pq.shipstatic.com/MiaowOnline_Android_5_recovery.apk.part0.bin",
-          "bytes": 13631488,
-          "sha256": "e2da6a939a1fbad640b918f774dbae0e63344896377c0c33982456d077e5ddf3"
-        },
-        {
-          "url": "https://streamy-shard-6yvk8pq.shipstatic.com/MiaowOnline_Android_5_recovery.apk.part1.bin",
-          "bytes": 11782145,
-          "sha256": "a79d12db8d891585d61db0a68399aea6cfe2befeef51f61023531683173ad8a9"
-        }
-      ],
-      "restores_feature_version": "1.2.0",
-      "from_version_codes": [
-        4
-      ],
-      "retains_updater": true
-    },
-    "download_page": "https://streamy-shard-6yvk8pq.shipstatic.com/"
+    "download_page": "https://biaoqing-xiaozao.shipstatic.com/#pet"
   },
-  "published_beijing": "2026-11-26T12:01:52+08:00",
+  "published_beijing": "2026-12-02T14:00:40+08:00",
   "notes": [
     "1.3.0 opt-in wand review on web and Android App preview. Software and motion channels are independent.",
     "Android user-confirmed same-signer upgrade code 4; recovery code 5 runs actual previous 1.2.0 features.",
-    "Preview downloads are time-limited unless retained by the owner. Dedicated bite, continuous gaze, and pant motions are pending."
+    "Preview downloads are time-limited unless retained by the owner. Dedicated bite, continuous gaze, and pant motions are pending.",
+    "2026-12-02: Android update discovery now points to 1.4.7 (code 18). Install through the existing system-confirmed workflow.",
+    "2026-12-02: The unavailable optional recovery entry was removed from the active Android channel. Prior manifests remain in Git history."
   ]
 }
